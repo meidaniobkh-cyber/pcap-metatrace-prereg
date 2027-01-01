@@ -1,0 +1,7 @@
+R1 attack: SSH-Bruteforce, 14-02-2018, port 22
+R1 attacker(s): 13.58.98.64 172.31.70.6
+R1 victim: 172.31.69.25
+R2 attack: DoS-GoldenEye, 15-02-2018, port 80
+R2 attacker(s): 18.219.211.138 172.31.70.46
+R2 victim: 172.31.69.25
+source page and access date: https://www.unb.ca/cic/datasets/ids-2018.html 2026-12-31
